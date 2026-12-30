@@ -1,6 +1,6 @@
 window.IHALE_VERISI = {
  "sonTarama": {
-  "tarih": "2026-12-29",
+  "tarih": "2026-12-30",
   "eklenen": 0
  },
  "ihaleler": [
